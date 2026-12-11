@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Delivery Prediction</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #101c3a, #263d67);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 650px;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #172b4d;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #718096;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            color: #263858;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #d8dfeb;
+            border-radius: 8px;
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #3867d6;
+            box-shadow: 0 0 5px rgba(56,103,214,0.2);
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: #315bd6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #203fa7;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #8993a4;
+            font-size: 12px;
+        }
+
+        @media(max-width: 500px) {
+            .container {
+                padding: 25px;
+            }
+
+            .header h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>📦 E-Commerce Delivery Prediction</h1>
+        <p>Machine Learning Based Delivery Status Prediction</p>
+    </div>
+
+    <form action="/predict" method="POST">
+
+        <div class="form-group">
+            <label>Customer Care Calls</label>
+            <input type="number" name="Customer_care_calls"
+                   min="1" required placeholder="Enter customer care calls">
+        </div>
+
+        <div class="form-group">
+            <label>Cost of the Product (₹)</label>
+            <input type="number" name="Cost_of_the_Product"
+                   min="1" required placeholder="Enter product cost">
+        </div>
+
+        <div class="form-group">
+            <label>Prior Purchases</label>
+            <input type="number" name="Prior_purchases"
+                   min="1" required placeholder="Enter prior purchases">
+        </div>
+
+        <div class="form-group">
+            <label>Discount Offered (%)</label>
+            <input type="number" name="Discount_offered"
+                   min="0" required placeholder="Enter discount">
+        </div>
+
+        <div class="form-group">
+            <label>Product Weight (Grams)</label>
+            <input type="number" name="Weight_in_gms"
+                   min="1" required placeholder="Enter product weight">
+        </div>
+
+        <button type="submit">Predict Delivery Status →</button>
+
+    </form>
+
+    <div class="footer">
+        Powered by Machine Learning | Random Forest Classifier
+    </div>
+
+</div>
+
+</body>
+</html>

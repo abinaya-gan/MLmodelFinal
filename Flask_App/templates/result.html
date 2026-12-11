@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #101c3a, #263d67);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .result-container {
+            background: white;
+            max-width: 550px;
+            width: 100%;
+            padding: 45px 35px;
+            text-align: center;
+            border-radius: 18px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+        }
+
+        .icon {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #172b4d;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            color: #718096;
+            font-size: 15px;
+            margin-bottom: 25px;
+        }
+
+        .prediction {
+            background: #edf3ff;
+            color: #244da9;
+            padding: 22px;
+            border-radius: 10px;
+            font-size: 21px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            background: #315bd6;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #203fa7;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #8993a4;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="result-container">
+
+    <div class="icon">📊</div>
+
+    <h1>Prediction Completed!</h1>
+
+    <p class="subtitle">
+        Your Machine Learning model has successfully generated the prediction.
+    </p>
+
+    <div class="prediction">
+        {{ prediction_text }}
+    </div>
+
+    <a href="/">← Make Another Prediction</a>
+
+    <div class="footer">
+        Random Forest Classification Model
+    </div>
+
+</div>
+
+</body>
+</html>
